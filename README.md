@@ -9,7 +9,7 @@ Claude finds the clip, sets the trim, shape, caption and speed, and gives you a 
 
 ## What it costs
 
-Nothing. You need a free [Streampal](https://streampal.gg) account to open the editor. Free exports carry a small Streampal watermark, and a paid clip plan removes it.
+Nothing, and you need no account. Free exports carry a small Streampal watermark, and a paid clip plan removes it. A free [Streampal](https://streampal.gg) account adds captions written from speech and saves your edits.
 
 ## Use it in Claude
 

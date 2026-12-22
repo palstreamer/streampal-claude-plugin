@@ -9,7 +9,7 @@ Streampal's editor runs in the user's browser. The tools set the clip up and ret
 
 1. If the user gave a Kick clip link, use it. If they named a streamer, call `find_kick_clips` and let them pick, unless they asked for something specific such as the newest or most viewed.
 2. Call `open_in_clip_editor` with what the user asked for. Leave out settings they did not mention: the editor has its own defaults. Suggest a short caption only if they want one.
-3. Give the user the link. Say that it needs a free Streampal account, that they check the preview and press Render, and that free exports carry a small watermark.
+3. Give the user the link. Say that it needs no account, that they check the preview, press Render and download the file, and that free exports carry a small watermark.
 
 You cannot see or hear the clip, so do not claim to know which moment is best. Work from its title, its length and what the user tells you.
 
