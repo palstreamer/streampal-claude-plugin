@@ -1,0 +1,12 @@
+{
+  "name": "streampal",
+  "owner": { "name": "Streampal", "url": "https://streampal.gg" },
+  "description": "Streampal's plugins for Claude.",
+  "plugins": [
+    {
+      "name": "streampal-clip-editor",
+      "source": "./",
+      "description": "Make vertical clips for TikTok, Shorts and Reels with Streampal's free browser editor."
+    }
+  ]
+}

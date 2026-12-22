@@ -1,0 +1,11 @@
+{
+  "name": "streampal-clip-editor",
+  "version": "1.0.0",
+  "description": "Make vertical clips for TikTok, Shorts and Reels with Streampal's free browser editor. Claude finds the Kick clip, sets the trim, shape and caption, and opens it ready to render.",
+  "author": { "name": "Streampal", "url": "https://streampal.gg" },
+  "homepage": "https://streampal.gg/tools/clipping-editor",
+  "repository": "https://github.com/palstreamer/streampal-claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://streampal.gg/privacy",
+  "keywords": ["clips", "kick", "tiktok", "shorts", "video"]
+}
